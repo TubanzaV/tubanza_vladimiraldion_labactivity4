@@ -1,0 +1,41 @@
+Menu //
+1. Run Interactive Checkout
+2. Run Automated Unit Tests
+3. Exit
+
+Select an option (1 or 2): 1
+
+
+Checkout
+Enter the original price of the item: $1000
+
+Select Discount Type:
+1. No Discount
+2. Standard Percentage Discount
+Enter choice (1 or 2): 2
+Enter discount percentage (e.g., 15 for 15%): 35
+
+Receipt
+Original Price: $1000.00
+Final Price:    $650.00
+______________________
+
+Menu //
+1. Run Interactive Checkout
+2. Run Automated Unit Tests
+3. Exit
+
+Select an option (1 or 2): 2
+
+Running Unit Test
+test_no_discount_returns_original_price (__main__.TestCheckoutSession.test_no_discount_returns_original_price) ... No discount behavior verified.
+ok
+test_standard_discount_applied_correctly (__main__.TestCheckoutSession.test_standard_discount_applied_correctly) ... Standard discount calculated correctly.
+ok
+test_zero_price_handling (__main__.TestCheckoutSession.test_zero_price_handling) ... Zero price boundary handled correctly.
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
